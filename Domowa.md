@@ -1,1 +1,0 @@
-### Witaj na wiki spolsczenia Age of Empires Definitive Edition.
